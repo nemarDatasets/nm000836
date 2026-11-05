@@ -1,0 +1,70 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Bae, Sungjin": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/vmg9jp4hgc",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000836",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000836",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "288 MB (161 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 40 participants, collected to assess the test-retest reliability of brain activation during robotic passive hand movement (RPHM) synchronized with a video game. The study used a randomized crossover design, motivated by the link between test-retest reliability of activation and brain plasticity in rehabilitation. This copy is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, and it contains hemoglobin (HbO/HbR) concentration signals from 160 recordings.",
+  "methods_description": "fNIRS hemoglobin concentration (HbO and HbR) time series were recorded during robotic passive hand movement with and without a synchronized video game in a randomized crossover design. Four recordings were made per participant. The source NIRS-KIT-style MATLAB tables were converted to SNIRF without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "test-retest reliability"
+    },
+    {
+      "term": "robotic passive hand movement"
+    },
+    {
+      "term": "video game"
+    },
+    {
+      "term": "neuroplasticity"
+    },
+    {
+      "term": "Rehabilitation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012046"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "64e300bd1990767c288d36d06f102145d7d8dcb60af2c51910cd15dfc3c04298"
+}

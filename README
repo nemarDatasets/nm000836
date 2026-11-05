@@ -1,4 +1,4 @@
-# Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study
+# fNIRS test-retest of robotic passive hand movement in adults (Bae et al. 2020)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -71,3 +71,11 @@ Acquisition facts that the recording files do not state, with where each value c
 ## Known gaps
 
 - no associated paper identified.
+
+## Source data, code and quality checks (version 1.0.2)
+
+- sourcedata/mendeley_vmg9jp4hgc/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check FLAG (hbo: declared unit implies median SD 400 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 429 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 385 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 1 outlier recordings.
+- sourcedata/paper/10.1002_brb3.1788.pdf: open-access PDF of the paper (CC-BY).

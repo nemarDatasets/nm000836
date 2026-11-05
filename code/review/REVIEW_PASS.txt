@@ -1,0 +1,1 @@
+2026-11-05T12:31:19Z lane9 wave-2 rerun (Known issues README / rule-1 deposit); review+verify of the converted content unchanged: VERDICT: FIX / VERIFY: RESOLVED

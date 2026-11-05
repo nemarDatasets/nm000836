@@ -1,0 +1,19 @@
+{
+ "reader": "nirskit_mat",
+ "include_regex": "(?i)(^|/)[AB]\\d{3}1\\.mat$",
+ "subject_regex": "([AB]\\d{2})\\d1\\.mat$",
+ "run_regex": "[AB]\\d{2}(\\d)1\\.mat$",
+ "group_regex": "([AB])\\d{4}\\.mat$",
+ "subjects_expected": 40,
+ "subjects_evidence": "census participants 40; file names <A|B><2-digit subject><recording digit>1.mat give 40 codes x 4 recordings",
+ "paper_doi": null,
+ "participants_note": [
+  "40 participants (census record of the release). The file-name prefix A/B (20 each) is kept as group; its meaning is not documented in the release metadata."
+ ],
+ "events_note": "The signal files carry no event markers; the meaning of recordings 1-4 per participant is not documented in the release metadata.",
+ "not_converted_note": "Not converted: the 160 companion files <code>0.mat (NIRS-KIT preproc_info with per-channel MNI coordinates, ch_MNI_mm, and rendering data) and tHbData (sum of HbO and HbR) in the signal files.",
+ "no_candidate_paper": true,
+ "known_issues": [
+  "The release does not state the unit of the HbO/HbR values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit)"
+ ]
+}

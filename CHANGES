@@ -1,3 +1,11 @@
+1.0.2
+  - sourcedata/ added: the original release files exactly as downloaded (320 files, 1,214,229,073 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - code/ added: converter snapshot a592a70c51, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
+  - code/qc/ added: unit check FLAG (hbo: declared unit implies median SD 400 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 429 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 385 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 1 outlier recordings.
+  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - Name changed to "fNIRS test-retest of robotic passive hand movement in adults (Bae et al. 2020)" (was "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study").
+
 1.0.1
   - Acquisition facts filled from written sources or documented tests, with provenance (README Data provenance table, FactsProvenance in *_nirs.json, code/facts.json; device-spec, software-convention and data-derived values flagged): device Shimadzu LABNIRS (probable; same group's (paper); wavelengths 780/805/830 (device-spec); hb unit mM*cm (software-convention); sampling frequency 37.037 (stated); channel kinds oxyData (HbO)/dxyData (HbR)/tHbData (HbT (stated); path length {'sd_distance_mm': 30, 'dpf': None} (paper). 
   - The files now load in MNE-Python; Known issues sentences no longer true were removed. Signal values unchanged.

@@ -1,0 +1,5 @@
+1.0.1
+  - Acquisition facts filled from written sources or documented tests, with provenance (README Data provenance table, FactsProvenance in *_nirs.json, code/facts.json; device-spec, software-convention and data-derived values flagged): device Shimadzu LABNIRS (probable; same group's (paper); wavelengths 780/805/830 (device-spec); hb unit mM*cm (software-convention); sampling frequency 37.037 (stated); channel kinds oxyData (HbO)/dxyData (HbR)/tHbData (HbT (stated); path length {'sd_distance_mm': 30, 'dpf': None} (paper). 
+  - The files now load in MNE-Python; Known issues sentences no longer true were removed. Signal values unchanged.
+1.0.0
+  - Initial private deposit.

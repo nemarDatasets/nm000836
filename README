@@ -78,4 +78,18 @@ Acquisition facts that the recording files do not state, with where each value c
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check FLAG (hbo: declared unit implies median SD 400 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 429 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 385 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 1 outlier recordings.
-- sourcedata/paper/10.1002_brb3.1788.pdf: open-access PDF of the paper (CC-BY).
+- sourcedata/paper/10.1002_brb3.1788.pdf: open-access PDF of doi:10.1002/brb3.1788, which an earlier version of this copy cited as the dataset paper; it describes a different study (see Known issues).
+
+## Paper and verification
+
+- Repository record: Bae, Sungjin (first author) (2021). Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study. https://doi.org/10.17632/vmg9jp4hgc
+- Association with this dataset: the repository record above is the source of this check. The paper linked to this release by the census (10.1002/brb3.1788) describes a different study (facts-lane verdict wrong-paper: data statement: k 0 (Bae et al. 2020, Brain Behav) is the group's PREVIOUS study; the Mendeley record of this release describes a later video-game crossover stu [...]; N: k 0: five subjects x 10 sessions; record: 40 subjects in a crossover design / deposit 40 sub-* folders (prefix A 20, B 20), 160 recordings; task: k 0: robotic passive hand movement at three speeds; record: RPHM vs RPHM + video game / deposit TaskName unknown; device: k 0: Shimadzu LABNIRS, 29 channels, 780/805/830 nm / deposit 24 channels per file, 37.037 Hz; device not stated in the release; authors: Bae S. (both) / deposit Authors: Bae, Sungjin).
+- Checked against this deposit at commit c2236e9942c9 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.17632_vmg9jp4hgc.txt (CC-BY; licence statement in the header of the .txt).
+- Agrees (1): participants.n (40).
+- Filled in from the repository record (0): no BIDS metadata field.
+- Disagrees (0): nothing.
+
+## Known issues
+
+- Paper/report check, association: an earlier version of this copy cited There is No test–retest reliability of brain activation induced by robotic passive hand movement: A functional NIRS study (https://doi.org/10.1002/brb3.1788) as the dataset paper; it describes a different study (the linked 2020 paper (5 subjects, 29 channels) is the predecessor study; this release is the 40-subject video-game crossover study described only in the Mendeley record. Facts from k 9 only.). Its PDF is kept in sourcedata/paper/10.1002_brb3.1788.pdf (not the paper of this dataset). The repository record of the release is the source of this copy.

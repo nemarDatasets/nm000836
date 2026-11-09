@@ -50,6 +50,13 @@
       "source": "Bae S. et al. 2020 Brain Behav 10:e01788, doi:10.1002/brb3.1788, PMC7559614 (the group's previous study)",
       "quote": "Note that the DD and conventional arrangement have the same source-detector (SD) distance of 3 cm for measuring brain activation",
       "note": "From the group's previous study (29-ch double-density layout); this release has 24 channels, layout not stated."
+    },
+    "participants.n": {
+      "value": 40,
+      "confidence": "stated",
+      "source": "repository record doi:10.17632/vmg9jp4hgc, record > description (Abstract), paragraph 5 (paper/report match 2026-11-08)",
+      "quote": "The 40 subjects are being offered both RPHM and RPHM+VG, according to the crossover design",
+      "note": "paper/report match verdict agree: the deposited data agree"
     }
   },
   "confidence_classes": {

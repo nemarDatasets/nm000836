@@ -1,3 +1,10 @@
+1.0.3
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit c2236e9942c9; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Correction (Bruno 2026-11-08, "fix the error"): There is No test–retest reliability of brain activation induced by robotic passive hand movement: A functional NIRS study (https://doi.org/10.1002/brb3.1788) had been presented as the dataset paper; it describes a different study. ReferencesAndLinks: 1 entry removed (added by this copy, not by the release). README: 1 line(s) corrected. See Known issues.
+  - sourcedata/paper/ added: 10.17632_vmg9jp4hgc.txt (CC-BY).
+  - README Known issues: 1 disagreement(s) between the repository record and the data recorded; the data were kept.
+  - code/facts.json: facts from the paper/report appended with their provenance.
+
 1.0.2
   - sourcedata/ added: the original release files exactly as downloaded (320 files, 1,214,229,073 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot a592a70c51, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

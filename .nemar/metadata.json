@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "fNIRS test-retest of robotic passive hand movement in adults (Bae et al. 2020)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 40 adults examining the test-retest reliability of brain activation during robotic passive hand movement synchronized with a video game. The release contains 160 recordings (about 5.3 h) of oxygenated and deoxygenated hemoglobin signals, converted to BIDS-NIRS with SNIRF files. The data come from the randomized crossover study described in the source Mendeley Data record (Bae, 2021), which tested whether a video game improves the reliability of activation, relating to brain plasticity and rehabilitation. The related paper Bae et al. 2020 (Brain and Behavior, doi:10.1002/brb3.1788) is the same group's earlier study on robotic passive hand movement without the video game; it is cited as a reference and does not describe this dataset.",
-  "methods_description": "Hemoglobin concentration changes (HbO, HbR) were recorded at about 37 Hz. The device is most likely a Shimadzu LABNIRS system, inferred from the sampling rate and the group's previous study rather than stated by the release. Wavelengths of 780, 805 and 830 nm and a 3 cm source-detector distance come from the device specification and the group's earlier paper. Participants received robotic passive hand movement with a video game in a crossover design. The exported NIRS-KIT-style MATLAB tables were converted to SNIRF without filtering or resampling. Hemoglobin values are in mM·cm (concentration change × path length), as released.",
+  "pipeline_stage": "enriched",
+  "title": "fNIRS test-retest of brain activation during robotic passive hand movement with and without a video game (Bae 2021)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 40 participants examining the test-retest reliability of brain activation during robotic passive hand movement, with and without a synchronized video game. The study used a randomized crossover design to test whether a video game promotes the repeatability of activation, a property linked to brain plasticity and rehabilitation. This is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, containing hemoglobin (HbO and HbR) concentration-change signals from 160 recordings.",
+  "methods_description": "Hemoglobin concentration changes (HbO, HbR) were recorded at about 37 Hz (sampling interval about 27 ms) with a fNIRS system, most likely a Shimadzu LABNIRS based on the same group's previous study (Bae et al. 2020). The recordings used three wavelengths (780, 805, 830 nm), 24 channels and a 30 mm source-detector distance. Table/MATLAB exports were converted to SNIRF without filtering or resampling. Values are in mM·cm (concentration change multiplied by path length).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,18 +30,16 @@
       "term": "video game"
     },
     {
-      "term": "neuroplasticity"
+      "term": "neurorehabilitation"
     },
     {
-      "term": "Rehabilitation",
+      "term": "Neuronal Plasticity",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012046"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
@@ -73,7 +71,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.67 GB (637 files)"
+    "1.67 GB (638 files)"
   ],
   "formats": [
     ".json",
@@ -87,5 +85,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "db83e600fdbd1063ca91c83598fc2dfe857472178445ba4480fa837f68e27efd"
+  "source_hash": "d683521657d499d89d12ad77ea0db5270fb15ed993c08b5c60970eb1748dde86"
 }

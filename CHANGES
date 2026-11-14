@@ -1,3 +1,8 @@
+1.0.6
+  - Name changed to "fNIRS test-retest of brain activation during robotic passive hand movement with and without a video game (Bae 2021)" (was "fNIRS test-retest of robotic passive hand movement in adults (Bae et al. 2020)")
+  - README: title follows the new Name (credit Bae 2021, the release; Bae et al. 2020 is the earlier study); Data provenance: Device and Path length are labelled as taken from the previous study, not from the paper of this dataset
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+
 1.0.5
   - In 1 document under sourcedata/, document-author properties that named persons who are not listed authors were replaced by the neutral placeholder "anonymized" (or "anon" where the field is too short for it); all other content is unchanged.
 

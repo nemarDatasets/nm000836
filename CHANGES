@@ -1,3 +1,6 @@
+1.0.7
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.6
   - Name changed to "fNIRS test-retest of brain activation during robotic passive hand movement with and without a video game (Bae 2021)" (was "fNIRS test-retest of robotic passive hand movement in adults (Bae et al. 2020)")
   - README: title follows the new Name (credit Bae 2021, the release; Bae et al. 2020 is the earlier study); Data provenance: Device and Path length are labelled as taken from the previous study, not from the paper of this dataset

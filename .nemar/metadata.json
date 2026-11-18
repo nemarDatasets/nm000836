@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "fNIRS test-retest of brain activation during robotic passive hand movement with and without a video game (Bae 2021)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 40 participants examining the test-retest reliability of brain activation during robotic passive hand movement, with and without a synchronized video game. The study used a randomized crossover design to test whether a video game promotes the repeatability of activation, a property linked to brain plasticity and rehabilitation. This is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, containing hemoglobin (HbO and HbR) concentration-change signals from 160 recordings.",
-  "methods_description": "Hemoglobin concentration changes (HbO, HbR) were recorded at about 37 Hz (sampling interval about 27 ms) with a fNIRS system, most likely a Shimadzu LABNIRS based on the same group's previous study (Bae et al. 2020). The recordings used three wavelengths (780, 805, 830 nm), 24 channels and a 30 mm source-detector distance. Table/MATLAB exports were converted to SNIRF without filtering or resampling. Values are in mM·cm (concentration change multiplied by path length).",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 40 participants examining the test-retest reliability of brain activation induced by robotic passive hand movement, with and without a synchronized video game, in a randomized crossover design. The release contains 160 recordings of oxy- and deoxy-hemoglobin signals (about 5.3 hours in total), converted to BIDS-NIRS with SNIRF files. The work relates to brain plasticity and rehabilitation paradigms.",
+  "methods_description": "Hemoglobin concentration signals (HbO and HbR) were recorded at a sampling frequency of about 37.04 Hz (stated in the release files). The acquisition device is not named in the release or its own description. The authors' earlier study of the same group (Bae et al. 2020, doi:10.1002/brb3.1788) used a Shimadzu LABNIRS system with wavelengths of 780, 805 and 830 nm, and the sampling rate here is consistent with that system. The device identification and the wavelengths are inferred from that earlier study and the Shimadzu specification, not stated by this dataset. The source-detector distance is likewise not stated in this release; the earlier study reported 30 mm. Hemoglobin values are in mM.cm (concentration change x optical path length), following the documented export convention of the software, as released. The original NIRS-KIT-style MATLAB tables were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,14 +33,14 @@
       "term": "neurorehabilitation"
     },
     {
-      "term": "Neuronal Plasticity",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Neuronal Plasticity",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
     }
   ],
   "related_identifiers": [
@@ -85,5 +85,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "d683521657d499d89d12ad77ea0db5270fb15ed993c08b5c60970eb1748dde86"
+  "source_hash": "92962a357e97e31ee9bab767b90e750b418c747fef70ffb41a522625692b8ba8"
 }

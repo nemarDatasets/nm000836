@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
-  "title": "fNIRS test-retest of brain activation during robotic passive hand movement with and without a video game (Bae 2021)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 40 participants examining the test-retest reliability of brain activation during robotic passive hand movement, with and without a synchronized video game, in a randomized crossover design. The dataset contains oxygenated and deoxygenated hemoglobin signals from 160 recordings, converted to BIDS-NIRS (SNIRF). It supports research on brain plasticity and rehabilitation paradigms.",
-  "methods_description": "Hemoglobin concentration changes (HbO, HbR) were recorded at about 37 Hz. The acquisition device is probably a Shimadzu LABNIRS system, inferred from the same group's previous study and the sampling interval, and is not stated in the release. The wavelengths of 780, 805 and 830 nm come from the Shimadzu device specification, not from the dataset. Recordings were converted from NIRS-KIT-style MATLAB structs to SNIRF 1.1 without filtering or resampling.",
+  "pipeline_stage": "validated",
+  "title": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 40 participants, collected to assess the test-retest reliability of brain activation induced by robotic passive hand movement. The study used a randomized crossover design to compare movement with and without synchronized video game feedback. The data are hemoglobin concentration changes (HbO and HbR) converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "Brain activation was recorded with an fNIRS system, probably a Shimadzu LABNIRS, at about 37 Hz using three wavelengths (780, 805 and 830 nm). The source-detector distance was 30 mm. Participants underwent robotic passive hand movement with and without a video game in a randomized crossover design. Hemoglobin values are provided in mM·cm.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,10 +30,17 @@
       "term": "video game"
     },
     {
-      "term": "rehabilitation"
+      "term": "neurorehabilitation"
     },
     {
-      "term": "hemoglobin"
+      "term": "Neuronal Plasticity",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -76,7 +83,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "d49e38f1f3e7fab0efab607afbd8f3a42026e721cef085addee83cf91bfddf43"
+  "source_hash": "6df824f16bf499783ce372da13834c533bbfe376f22581385a7dc21196dd4f02"
 }

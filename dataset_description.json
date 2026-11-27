@@ -26,5 +26,8 @@
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
   "DatasetVersion": "1.0.1",
-  "Version": "1.0.10"
+  "Version": "1.0.10",
+  "EthicsApprovals": [
+    "This study was approved by the Institutional Review Board of Daegu Gyeongbuk Institute of Science and Technology. (pmc_html:PMC7559614 (doi:10.1002/brb3.1788))"
+  ]
 }

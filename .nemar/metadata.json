@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 40 participants, collected to assess the test-retest reliability of brain activation induced by robotic passive hand movement. The study used a randomized crossover design to compare movement with and without synchronized video game feedback. The data are hemoglobin concentration changes (HbO and HbR) converted to BIDS-NIRS in SNIRF format.",
-  "methods_description": "Brain activation was recorded with an fNIRS system, probably a Shimadzu LABNIRS, at about 37 Hz using three wavelengths (780, 805 and 830 nm). The source-detector distance was 30 mm. Participants underwent robotic passive hand movement with and without a video game in a randomized crossover design. Hemoglobin values are provided in mM·cm.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 40 participants, collected to study the test-retest reliability of brain activation during robotic passive hand movement (RPHM) synchronized with a video game, in a randomized crossover design. The release contains 160 recordings of oxygenated (HbO) and deoxygenated (HbR) hemoglobin signals, converted to BIDS-NIRS (SNIRF). Only HbO and HbR were converted; the total Hb series stays in the source files. Values are in mM·cm (concentration change multiplied by path length), as released. Task labels are not available in this copy. The file-name prefix A/B (20 participants each) is kept as the group, but its meaning is not documented, so the mapping of recordings to conditions (with or without video game, or session order) is not established here.",
+  "methods_description": "Brain activation was measured with a continuous-wave fNIRS system sampled at about 37 Hz. The device is not stated in the release; it is probably a Shimadzu LABNIRS with three wavelengths (780, 805, 830 nm), inferred from the same group's previous study and the sampling interval. Hemoglobin concentration-change signals were exported as NIRS-KIT/NIRS-SPM MATLAB structs and converted to SNIRF. Only HbO and HbR were converted, without filtering or resampling. Values are in mM·cm as released.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,7 +30,7 @@
       "term": "video game"
     },
     {
-      "term": "neurorehabilitation"
+      "term": "rehabilitation"
     },
     {
       "term": "Neuronal Plasticity",
@@ -38,9 +38,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "crossover study"
     }
   ],
   "related_identifiers": [
@@ -86,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6df824f16bf499783ce372da13834c533bbfe376f22581385a7dc21196dd4f02"
+  "source_hash": "e1e29eed45879f20db0d3afb9a363ecc4dc55b30104f39bffbc3f7b9592e563b"
 }

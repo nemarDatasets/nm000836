@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 40 participants in a randomized crossover test-retest study of brain activation during robotic passive hand movement, performed with and without a synchronized video game. The study examines whether the video game improves the test-retest reliability of brain activation, which is related to brain plasticity and rehabilitation. The release provides oxygenated and deoxygenated hemoglobin concentration changes converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Hemoglobin concentration changes (HbO, HbR) were recorded from 160 sessions in 40 participants, probably with a Shimadzu LABNIRS system using three wavelengths (780, 805, 830 nm) at about 37 Hz. The released NIRS-KIT-style MATLAB structs were converted unchanged to SNIRF 1.1 with no filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 40 participants in a randomized crossover study of test-retest reliability (TRR) of brain activation. Activation was induced by robotic passive hand movement, with and without a synchronized video game intended to improve TRR. The BIDS-NIRS copy holds oxygenated and deoxygenated haemoglobin concentration changes in SNIRF format, converted unchanged from the original Mendeley Data release.",
+  "methods_description": "Brain activation was recorded with fNIRS, probably a Shimadzu LABNIRS system with wavelengths of 780, 805 and 830 nm, sampled at about 37 Hz. Participants received robotic passive hand movement with and without a video game in a randomized crossover design. Released HbO and HbR concentration changes (mM·cm) were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,12 +33,14 @@
       "term": "rehabilitation"
     },
     {
-      "term": "hemoglobin"
-    },
-    {
       "term": "Neuronal Plasticity",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -84,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "fa76bca25afbbddecd45de207badc64b62df796ffe7dc43bf6f0c9b747f5615e"
+  "source_hash": "3f096ae88beb9443d606f521040dcb4912bccceaed8ed6d7afc436791d19f1da"
 }

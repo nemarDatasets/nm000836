@@ -1,7 +1,7 @@
 {
   "Name": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Bae, Sungjin"
@@ -11,6 +11,10 @@
     "https://data.mendeley.com/datasets/vmg9jp4hgc"
   ],
   "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The repository record (doi:10.17632/vmg9jp4hgc) says: \"There are two types of uploaded data as follows: first the relative changes in concentration of oxygenated hemoglobin, deoxygenated hemoglobin, and total hemoglobin; second, 3d coordinates of anatomical landmark and the placement of optodes.\" Source format as read by the converter: NIRS-KIT-style MATLAB structs."
+    },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "a592a70c51",
@@ -26,7 +30,7 @@
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
   "DatasetVersion": "1.0.1",
-  "Version": "1.0.10",
+  "Version": "1.0.11",
   "EthicsApprovals": [
     "This study was approved by the Institutional Review Board of Daegu Gyeongbuk Institute of Science and Technology. (pmc_html:PMC7559614 (doi:10.1002/brb3.1788))"
   ]

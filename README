@@ -1,7 +1,9 @@
 # fNIRS test-retest of brain activation during robotic passive hand movement with and without a video game (Bae 2021)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
+## Dataset type: derivative
+- dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
+- The repository record (doi:10.17632/vmg9jp4hgc) says: "There are two types of uploaded data as follows: first the relative changes in concentration of oxygenated hemoglobin, deoxygenated hemoglobin, and total hemoglobin; second, 3d coordinates of anatomical landmark and the placement of optodes." Source format as read by the converter: NIRS-KIT-style MATLAB structs.
 ## Original description (repository metadata, shortened)
 
 Test-retest reliability (TRR) of brain activation, the likelihood that a certain brain area is repeatedly activated, is deeply related to brain plasticity, the basic paradigm of rehabilitation. In this study, we opted for a video game (VG) to promote TRR of robotic passive hand movement (RPHM), [...]

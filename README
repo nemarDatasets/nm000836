@@ -1,4 +1,6 @@
-# fNIRS test-retest of brain activation during robotic passive hand movement with and without a video game (Bae 2021)
+# Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study
+
+In short: fNIRS test-retest of brain activation during robotic passive hand movement with and without a video game (Bae 2021).
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 ## Dataset type: derivative

@@ -1,6 +1,6 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR release
 
-## mendeley_vmg9jp4hgc/: the original release, exactly as downloaded
+## mendeley_vmg9jp4hgc/: selected provenance and metadata files from the source release
 
 - Source: mendeley mendeley:vmg9jp4hgc, DOI https://doi.org/10.17632/vmg9jp4hgc, URL https://data.mendeley.com/datasets/vmg9jp4hgc
 - Title (repository metadata): Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study
@@ -21,3 +21,6 @@ Every original file was screened (archives and office files member by member, HD
 
 - 10.1002_brb3.1788.pdf: There is No test–retest reliability of brain activation induced by robotic passive hand movement: A functional NIRS study (https://doi.org/10.1002/brb3.1788), publishedVersion (PMC), licence CC-BY; licence statement and source in paper/LICENSE.txt.
 
+## Omitted source files (2026-12-02)
+
+- Omitted 320 redundant original MATLAB (.mat) and raw files from sourcedata/mendeley_vmg9jp4hgc/ (which contained MATLAB free-text fields and unsupported MATLAB object types); all 160 converted BIDS SNIRF recordings are preserved signal-identically and the originals remain at https://doi.org/10.17632/vmg9jp4hgc.

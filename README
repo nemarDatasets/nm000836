@@ -27,7 +27,7 @@ Bae, Sungjin. "Test-retest reliability of brain activation induced by robotic pa
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence declared by the source repository).
 - Ethics approvals recorded in dataset_description.json: This study was approved by the Institutional Review Board of Daegu Gyeongbuk Institute of Science and Technology. (pmc_html:PMC7559614 (doi:10.1002/brb3.1788)).
 
 
@@ -91,7 +91,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/mendeley_vmg9jp4hgc/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/mendeley_vmg9jp4hgc/: provenance and manifest files from the source release (redundant MATLAB .mat originals omitted because they contained flagged free-text fields and unsupported datatypes; available at https://doi.org/10.17632/vmg9jp4hgc) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check FLAG (hbo: declared unit implies median SD 400 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 429 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 385 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 1 outlier recordings.

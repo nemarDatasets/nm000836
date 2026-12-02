@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 40 participants examining the test-retest reliability of brain activation during robotic passive hand movement, with and without a synchronized video game, in a randomized crossover design. The release contains relative concentration changes of oxygenated and deoxygenated hemoglobin, converted to BIDS-NIRS (SNIRF) as a derivative dataset. The study tests whether a video game improves the reliability of activation induced by passive hand movement, a paradigm relevant to rehabilitation and brain plasticity.",
-  "methods_description": "Relative concentration changes of oxygenated (HbO) and deoxygenated (HbR) hemoglobin were recorded at about 37 Hz. The device is probably a Shimadzu LABNIRS system with wavelengths of 780, 805 and 830 nm, but this is inferred from the group's previous study and the manufacturer specification, not stated in the dataset itself. The source release also contains a total hemoglobin (HbT) table, but only HbO and HbR were converted. Participants underwent repeated sessions of robotic passive hand movement with and without a video game in a randomized crossover design. Source NIRS-KIT-style MATLAB structs were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains fNIRS recordings from 40 participants in a randomized crossover study of test-retest reliability of brain activation during robotic passive hand movement, with and without synchronization to a video game. It provides oxygenated and deoxygenated haemoglobin concentration changes (160 recordings, 37.037 Hz) converted to BIDS-NIRS (SNIRF) from the public Mendeley Data release. The study examines whether a video game improves the repeatability of brain activation, which relates to brain plasticity and rehabilitation.",
+  "methods_description": "Cortical activation was measured with continuous-wave fNIRS (probably a Shimadzu LABNIRS with wavelengths of 780, 805 and 830 nm) during robotic passive hand movement, with and without a video game, in a randomized crossover design. Released HbO and HbR concentration changes (mM*cm) were converted unchanged from NIRS-KIT-style MATLAB structs to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,6 +31,12 @@
     },
     {
       "term": "rehabilitation"
+    },
+    {
+      "term": "hemoglobin"
+    },
+    {
+      "term": "neuronal plasticity"
     }
   ],
   "related_identifiers": [
@@ -67,8 +73,6 @@
     ".json",
     ".mat",
     ".md",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -76,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1f7182675b95eaf1c373edf4da1ab0725390d8920a9cd6b6b5d37f103f5e2628"
+  "source_hash": "67c875092fee06d40297a808f0a039487c107136e89f362ba27bcf836c40e642"
 }

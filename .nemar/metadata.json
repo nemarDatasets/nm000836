@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 40 participants assessing the test-retest reliability of brain activation during robotic passive hand movement, with and without synchronization to a video game, in a randomized crossover design. It provides oxygenated and deoxygenated hemoglobin concentration changes, converted to BIDS-NIRS (SNIRF) from the public Mendeley Data release. The study examines whether a video game promotes the repeatability of cortical activation, a concept linked to brain plasticity and rehabilitation.",
-  "methods_description": "Hemoglobin concentration changes (HbO, HbR) were recorded with a probable Shimadzu LABNIRS system (wavelengths 780, 805, 830 nm) at about 37 Hz in a randomized crossover design with robotic passive hand movement, with and without a video game. Released NIRS-KIT-style MATLAB structs were converted unchanged to SNIRF.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 40 participants, collected to assess the test-retest reliability of brain activation during robotic passive hand movement, with and without a synchronized video game, in a randomized crossover design. It provides oxygenated and deoxygenated hemoglobin concentration changes as released by the original depositor, converted to BIDS-NIRS (SNIRF) format. The study examines whether a video game can improve the reproducibility of movement-induced cortical activation, which is relevant to brain plasticity and rehabilitation.",
+  "methods_description": "Brain activation was recorded with a multichannel continuous-wave fNIRS system (probably Shimadzu LABNIRS, three wavelengths of 780, 805 and 830 nm) at about 37 Hz during robotic passive hand movement with and without a video game. The released HbO and HbR concentration changes (mM*cm) were converted unchanged from NIRS-KIT-style MATLAB structs to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,12 +30,13 @@
       "term": "video game"
     },
     {
-      "term": "Rehabilitation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012046"
+      "term": "rehabilitation"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "hemoglobin"
+    },
+    {
+      "term": "randomized crossover"
     }
   ],
   "related_identifiers": [
@@ -69,6 +70,7 @@
     "1.95 GB (798 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -78,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2c6c9c073223fa7a1ea240e7467efaafef4d0b187bfad677bf333b3ebf3cba38"
+  "source_hash": "434114b1908974b0f2f9d72a72862b9e46752f70e884248a9e0fb87f035d76c8"
 }

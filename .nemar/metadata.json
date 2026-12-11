@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 40 participants, collected to assess the test-retest reliability of brain activation during robotic passive hand movement, with and without a synchronized video game, in a randomized crossover design. It provides oxygenated and deoxygenated hemoglobin concentration changes as released by the original depositor, converted to BIDS-NIRS (SNIRF) format. The study examines whether a video game can improve the reproducibility of movement-induced cortical activation, which is relevant to brain plasticity and rehabilitation.",
-  "methods_description": "Brain activation was recorded with a multichannel continuous-wave fNIRS system (probably Shimadzu LABNIRS, three wavelengths of 780, 805 and 830 nm) at about 37 Hz during robotic passive hand movement with and without a video game. The released HbO and HbR concentration changes (mM*cm) were converted unchanged from NIRS-KIT-style MATLAB structs to SNIRF.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 40 participants examining the test-retest reliability of brain activation during robotic passive hand movement, with and without synchronization to a video game, in a randomized crossover design. The release contains HbO and HbR concentration changes (160 recordings, ~37 Hz), converted to BIDS-NIRS (SNIRF) from the original Mendeley Data deposit. The study investigates whether a video game can promote test-retest reliability of activation, a property linked to brain plasticity and rehabilitation.",
+  "methods_description": "Hemoglobin concentration changes were recorded with a multichannel continuous-wave fNIRS system (probably Shimadzu LABNIRS; wavelengths 780, 805 and 830 nm) at about 37 Hz during robotic passive hand movement with and without a video game. The source NIRS-KIT-style MATLAB structs were converted unchanged to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,10 +33,14 @@
       "term": "rehabilitation"
     },
     {
-      "term": "hemoglobin"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "randomized crossover"
+      "term": "Neuronal Plasticity",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
     }
   ],
   "related_identifiers": [
@@ -80,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "434114b1908974b0f2f9d72a72862b9e46752f70e884248a9e0fb87f035d76c8"
+  "source_hash": "0428f4af09f8a1cf94b0e378f970e9ceba98c3ebebfafa0ea48e22c7636f3389"
 }

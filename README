@@ -13,7 +13,7 @@ Test-retest reliability (TRR) of brain activation, the likelihood that a certain
 
 ## Citation and contact
 
-Bae, Sungjin. "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study". https://data.mendeley.com/datasets/vmg9jp4hgc. This deposit is a signal-identical BIDS conversion of that release.
+Bae, Sungjin. "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study". https://data.mendeley.com/datasets/vmg9jp4hgc. This deposit is a BIDS-converted BIDS conversion of that release.
 
 ## Source
 
@@ -33,7 +33,7 @@ Bae, Sungjin. "Test-retest reliability of brain activation induced by robotic pa
 
 ## At a glance
 
-- 40 participant(s); 160 SNIRF recording(s); task(s): unknown; sampling 37.037 Hz (conversion is signal-identical; details in Conversion below).
+- 40 participant(s); 160 SNIRF recording(s); task(s): unknown; sampling 37.037 Hz (conversion is BIDS-converted; details in Conversion below).
 
 ## Contents of this copy
 

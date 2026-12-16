@@ -25,7 +25,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.17632/vmg9jp4hgc",
-      "URL": "https://data.mendeley.com/datasets/vmg9jp4hgc"
+      "URL": "https://data.mendeley.com/datasets/vmg9jp4hgc",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite Bae, Sungjin. \"Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study\". https://data.mendeley.com/datasets/vmg9jp4hgc, and this NEMAR deposit.",

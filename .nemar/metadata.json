@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 40 participants, collected to assess the test-retest reliability of brain activation during robotic passive hand movement, with and without a synchronized video game, in a randomized crossover design. The release provides oxygenated and deoxygenated hemoglobin concentration changes. This copy is converted to BIDS-NIRS (SNIRF) from the public Mendeley Data release.",
-  "methods_description": "Hemoglobin concentration changes (HbO, HbR) were recorded at about 37 Hz, probably with a Shimadzu LABNIRS system using three wavelengths (780, 805, 830 nm). Released NIRS-KIT-style MATLAB structs were converted unchanged to SNIRF 1.1 as processed hemoglobin channels. 160 recordings from 40 participants were converted.",
+  "description": "A derivative BIDS-NIRS dataset of functional near-infrared spectroscopy recordings from 40 participants, collected to assess the test-retest reliability of brain activation evoked by robotic passive hand movement synchronized with a video game. The study used a randomized crossover design. The data hold unfiltered oxygenated and deoxygenated haemoglobin concentration changes (24 HbO and 24 HbR channels per recording) converted to SNIRF from a Mendeley Data release.",
+  "methods_description": "Relative concentration changes of oxygenated and deoxygenated haemoglobin were recorded with fNIRS in a randomized crossover design, with up to four runs per subject. The released values were converted unchanged to SNIRF in BIDS-NIRS format, without filtering, resampling, cropping or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -18,6 +18,9 @@
   },
   "keywords": [
     {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
       "term": "fNIRS"
     },
     {
@@ -30,15 +33,10 @@
       "term": "video game"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "hemoglobin"
     },
     {
-      "term": "rehabilitation"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "randomized crossover trial"
     }
   ],
   "related_identifiers": [
@@ -56,11 +54,6 @@
       "identifier": "https://nemar.org/dataset/nm000836",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1002/brb3.1788",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -82,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "48ffde3c95db3a2ae08a3071085b56c00ea67b700692a6b59987b550f55bf3fa"
+  "source_hash": "75a8fd7a3a5bd6c546fb0f3e0487890f1bd86a641feb8b00bc93a0b9d950a71d"
 }

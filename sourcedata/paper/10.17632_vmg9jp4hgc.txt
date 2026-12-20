@@ -1,7 +1,7 @@
 # Plain text of the repository record: Bae, Sungjin (first author) (2021). Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study. https://doi.org/10.17632/vmg9jp4hgc
 # Source of this copy: https://api.datacite.org/dois/10.17632%2Fvmg9jp4hgc (version n/a), retrieved n/a; source sha256 711bf6dd82586ce4c189e29a40d7c37fdcb88de9cde323ab968c9a41e38e9e93.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text by the provenance review (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 # nm000836 paper 9
 # doi: 10.17632/vmg9jp4hgc

@@ -13,6 +13,6 @@
  "size_gb": "1.21",
  "n_files": "320",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/vmg9jp4hgc",
+ "local_path": "<PATH_TO_DATA>/ceph/groups/sdp190/dataset-maintainer/census-tools-20261103/data/mendeley/vmg9jp4hgc",
  "title": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional"
 }

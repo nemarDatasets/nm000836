@@ -1,7 +1,7 @@
 {
  "cid": "mendeley:vmg9jp4hgc",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/vmg9jp4hgc",
+ "target_dir": "<PATH_TO_DATA>/ceph/groups/sdp190/dataset-maintainer/census-tools-20261103/data/mendeley/vmg9jp4hgc",
  "time": "2026-11-04T13:53:24Z",
  "recordings": [
   {

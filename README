@@ -1,113 +1,58 @@
 # Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study
 
-In short: fNIRS test-retest of brain activation during robotic passive hand movement with and without a video game (Bae 2021).
+This derivative BIDS-NIRS dataset contains the released oxygenated and deoxygenated haemoglobin concentration changes converted to SNIRF. Values were not filtered, resampled, cropped, or rescaled. The source release is identified in `sourcedata/LICENCE-source.txt` and is licensed CC-BY-4.0.
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-## Dataset type: derivative
-- dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
-- The repository record (doi:10.17632/vmg9jp4hgc) says: "There are two types of uploaded data as follows: first the relative changes in concentration of oxygenated hemoglobin, deoxygenated hemoglobin, and total hemoglobin; second, 3d coordinates of anatomical landmark and the placement of optodes." Source format as read by the converter: NIRS-KIT-style MATLAB structs.
-## Original description (repository metadata, shortened)
+## Census
 
-Test-retest reliability (TRR) of brain activation, the likelihood that a certain brain area is repeatedly activated, is deeply related to brain plasticity, the basic paradigm of rehabilitation. In this study, we opted for a video game (VG) to promote TRR of robotic passive hand movement (RPHM), [...]
+- Subjects: exactly 40 (`sub-A01`–`sub-A20` and `sub-B21`–`sub-B40`), matching `participants.tsv`.
+- Sessions: none; no `ses-*` directories or session entities are present.
+- Recordings: exactly 160 SNIRF files, four runs for each subject except `sub-A05` (runs 1, 2, 3, and 5), with the run inventory represented by the matching sidecars and `channels.tsv` files on disk.
+- Channel counts: every one of the 160 recordings has exactly 48 BIDS `NIRSCWAMPLITUDE` channels: 24 HbO (`NIRSCWHBO`) plus 24 HbR (`NIRSCWHBR`). Thus the per-recording `channel_counts` value is `48` for all 160 recordings.
+- Sampling rates: 159 recordings have `sampling_rates_hz` value `37.037`; the exception is `sub-A06/nirs/sub-A06_task-unknown_run-2_nirs.snirf` with value `7.4074`. These are the values in all 160 recording sidecars.
+- Tasks: `unknown` for every recording. Events: none.
 
+## Participants and source mapping
 
-## Citation and contact
+`participants.tsv` contains all 40 BIDS subjects and their source groups. `sourcedata/numeric_code_map.tsv` contains only benign numeric source codes (`A01`–`A20`, `B21`–`B40`) mapped to the corresponding BIDS label; it contains no names, personal codes, or timestamps.
 
-Bae, Sungjin. "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study". https://data.mendeley.com/datasets/vmg9jp4hgc. This deposit is a BIDS-converted BIDS conversion of that release.
+## Directory layout
 
-## Source
+The following layout matches the files present in this repository:
 
-- Repository: mendeley (mendeley:vmg9jp4hgc)
-- Dataset DOI: https://doi.org/10.17632/vmg9jp4hgc
-- URL: https://data.mendeley.com/datasets/vmg9jp4hgc
-- Creators (repository metadata): Bae, Sungjin
-- Publication year: 2021
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+```text
+LICENSE
+README
+CHANGES
+dataset_description.json
+participants.tsv
+participants.json
+code/
+  README, conversion/, pipeline/, processing/, qc/, review/, facts.json, summary.json
+derivatives/neuralreport/
+  README.md, dataset_description.json, report.html, summary.json
+sourcedata/
+  LICENCE-source.txt
+  README
+  numeric_code_map.tsv
+  mendeley_vmg9jp4hgc/EXCLUDED.tsv
+  mendeley_vmg9jp4hgc/MANIFEST.tsv
+  paper/10.17632_vmg9jp4hgc.txt
+  paper/LICENSE.txt
+sub-*/nirs/
+  *_coordsystem.json, *_optodes.tsv
+  *_channels.tsv, *_nirs.json, *_nirs.snirf
+```
 
+Each `sub-*/nirs/` directory contains the subject's coordinate and optode files plus the recording triplets (`channels.tsv`, `nirs.json`, `nirs.snirf`) listed by the census above. No `ses-*` tree is present.
 
-## Licence and ethics status (2026-12-01)
+## Citation and licence
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence declared by the source repository).
-- Ethics approvals recorded in dataset_description.json: This study was approved by the Institutional Review Board of Daegu Gyeongbuk Institute of Science and Technology. (pmc_html:PMC7559614 (doi:10.1002/brb3.1788)).
+Please cite Bae, Sungjin, the original data release at https://doi.org/10.17632/vmg9jp4hgc, and this NEMAR deposit. The source and this repository are distributed under CC-BY-4.0; see `LICENSE` and `sourcedata/LICENCE-source.txt`.
 
+## Ethics
 
-## At a glance
+The release metadata states: “This study was approved by the Institutional Review Board of Daegu Gyeongbuk Institute of Science and Technology.”
 
-- 40 participant(s); 160 SNIRF recording(s); task(s): unknown; sampling 37.037 Hz (conversion is BIDS-converted; details in Conversion below).
+## Conversion notes
 
-## Contents of this copy
-
-- Recordings converted: 160 of 160 selected (table files in the release); subjects: 40; total duration: 5.336 h.
-- fNIRS recording files found by the census, by format: {'table': 160}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 160}. They stay available from the source repository.
-- Not converted: the 160 companion files <code>0.mat (NIRS-KIT preproc_info with per-channel MNI coordinates, ch_MNI_mm, and rendering data) and tHbData (sum of HbO and HbR) in the signal files.
-- Tasks (BIDS task labels): unknown.
-- Signal type (census): Hb concentration (table names/headers).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 3840, 'NIRSCWHBR': 3840}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
-
-## Participants
-
-- participants.tsv lists the 40 converted subjects. Columns group come from the source participants.tsv or the recording file headers (40 subjects).
-- 40 participants (census record of the release). The file-name prefix A/B (20 each) is kept as group; its meaning is not documented in the release metadata.
-
-## Conversion
-
-- NIRS-KIT-style MATLAB structs were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a).
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- Notes from the readers: NIRS-KIT-style MATLAB struct (v5); fs from variable fs; source/detector indices are channel numbers; hemoglobin values are in mM.cm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C, copy R6/facts/fu1/sou)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it; probe wavelengths [780.0, 805.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C, copy R6/facts/fu1/sou).
-
-## Data provenance
-
-Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
-
-| Fact | Value | Source | Quote | Confidence |
-|---|---|---|---|---|
-| Device | Shimadzu LABNIRS (probable; same group's previous study + 27-ms sampling) | Bae S. et al. 2020 Brain Behav 10:e01788, doi:10.1002/brb3.1788, PMC7559614 (the group's previous study); https://doi.org/10.17632/vmg9jp4hgc (description); ... | "brain activation was measured by an fNIRS system (LABNIRS; Shimadzu) with continuous near-infrared light of three wavelengths (780, 805, and 830 nm) at a sampling rate of 27 Hz" (previous study); nirs_data.fs: 37.03703703703704 | previous study (Bae et al. 2020, not the paper of this dataset) |
-| Wavelengths (nm) | 780, 805, 830 | https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C, copy R6/facts/fu1/... | p.3 "Shimadzu near-infrared optical brain-function imaging systems use three wavelengths — 780, 805, and 830 nm" | device-spec |
-| Hemoglobin unit | mM*cm | https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C, copy R6/facts/fu1/... | Brochure p.4 "the change in Hb (change in Hb concentration multiplied by the path length) is determined instead"; p.13 axis "Hb concentration fluctuations (mM cm)"; Noah 2015: "total-Hb) concentration changes as ΔoxyHb, ΔdeoxyHb, and ΔtotalHb respectively in an arbitrary unit (μM cm) using the following equations: ΔoxyHb = -1.4887 × Δabs 780 + 0.5970 × Δabs 805 + 1.4847 × Δabs 830" | software-convention |
-| Sampling frequency (Hz) | 37.037 | a release file (.mat) | nirs_data.fs: 37.03703703703704 | stated |
-| Channel kinds | oxyData (HbO), dxyData (HbR), tHbData (HbT) | a release file (.mat) | .oxyData: ndarray (4448, 24) .dxyData: ndarray (4448, 24) .tHbData: ndarray (4448, 24) | stated |
-| Path length | sd_distance_mm=30; dpf=None | Bae S. et al. 2020 Brain Behav 10:e01788, doi:10.1002/brb3.1788, PMC7559614 (the group's previous study) | Note that the DD and conventional arrangement have the same source-detector (SD) distance of 3 cm for measuring brain activation | previous study (Bae et al. 2020, not the paper of this dataset) |
-
-- Flag: Wavelengths (nm), Hemoglobin unit not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
-- Device: Dataset description (DataCite, creator Sungjin Bae): "we opted for a video game (VG) to promote TRR of robotic passive hand movement (RPHM), since our previous study has shown that RPHM has a low TRR" - the previous study is Bae et al. 2020 (same first author, same robot/TRR paradigm), which states "brain activation was measured by an fNIRS system (LABNIRS; Shimadzu) with continuous near-infrar...
-- Wavelengths (nm): Model basis: LABNIRS probable (see device); the group's previous LABNIRS study states 780/805/830 nm. Strength: moderate: model inferred, but every Shimadzu optical brain-function system uses 780/805/830 (C297-E089C p.3), so only the vendor identification matters; vendor evidence = previous study + 27-ms LABNIRS period + oxy/deoxy/total triplet. The brochure states the three wavelengths for all...
-- Path length: From the group's previous study (29-ch double-density layout); this release has 24 channels, layout not stated.
-
-## Optode positions
-
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (e) none.
-
-## Events
-
-- 0 events over all runs.
-- The converted files carry no events. The signal files carry no event markers; the meaning of recordings 1-4 per participant is not documented in the release metadata.
-
-## Known gaps
-
-- no associated paper identified.
-
-## Source data, code and quality checks (version 1.0.2)
-
-- sourcedata/mendeley_vmg9jp4hgc/: provenance and manifest files from the source release (redundant MATLAB .mat originals omitted because they contained flagged free-text fields and unsupported datatypes; available at https://doi.org/10.17632/vmg9jp4hgc) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check FLAG (hbo: declared unit implies median SD 400 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 429 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 385 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 1 outlier recordings.
-
-## Paper and verification
-
-- Repository record: Bae, Sungjin (first author) (2021). Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study. https://doi.org/10.17632/vmg9jp4hgc
-- Association with this dataset: the repository record above is the source of this check. The paper linked to this release by the census (10.1002/brb3.1788) describes a different study (verdict wrong-paper: data statement: k 0 (Bae et al. 2020, Brain Behav) is the group's PREVIOUS study; the Mendeley record of this release describes a later video-game crossover stu [...]; N: k 0: five subjects x 10 sessions; record: 40 subjects in a crossover design / deposit 40 sub-* folders (prefix A 20, B 20), 160 recordings; task: k 0: robotic passive hand movement at three speeds; record: RPHM vs RPHM + video game / deposit TaskName unknown; device: k 0: Shimadzu LABNIRS, 29 channels, 780/805/830 nm / deposit 24 channels per file, 37.037 Hz; device not stated in the release; authors: Bae S. (both) / deposit Authors: Bae, Sungjin).
-- Checked against this deposit at commit c2236e9942c9 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.17632_vmg9jp4hgc.txt (CC-BY; licence statement in the header of the .txt).
-- Agrees (1): participants.n (40).
-- Filled in from the repository record (0): no BIDS metadata field.
-- Disagrees (0): nothing.
-
-## Known issues
-
-## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- All 160 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+The source files contain HbO, HbR, and HbT-related values. This conversion retains the released HbO and HbR values as 48 processed channels per recording. The source did not provide optode positions usable as anatomical coordinates; the BIDS optode files document that limitation. The numeric subject map is retained for provenance and contains no identifying information.

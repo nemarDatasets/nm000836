@@ -94,7 +94,7 @@
  "size_gb": "1.21",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 320 files at download",
- "local_path": "<PATH_TO_DATA>/ceph/groups/sdp190/dataset-maintainer/census-tools-20261103/data/mendeley/vmg9jp4hgc",
+ "local_path": "<PATH_TO_DATA>/shared_storage/groups/research_group/dataset-maintainer/census-tools-20261103/data/mendeley/vmg9jp4hgc",
  "mirrors": "10.17632/vmg9jp4hgc.1 (DataCite related)",
  "flags": "channels_max 362 > 300",
  "notes": "none",

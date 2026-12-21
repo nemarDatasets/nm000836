@@ -13,7 +13,7 @@ import sys
 import tarfile
 import zipfile
 
-PYLIB = '<PATH_TO_DATA>/ceph/groups/sdp190/dataset-maintainer/census-tools-20261103/containers/pylib'
+PYLIB = '<PATH_TO_DATA>/shared_storage/groups/research_group/dataset-maintainer/census-tools-20261103/containers/pylib'
 ARCH_RX = re.compile(r'(?i)\.(zip|7z|rar|tar|tgz|tar\.gz|tar\.bz2|tbz2|tar\.xz|txz)$')
 
 

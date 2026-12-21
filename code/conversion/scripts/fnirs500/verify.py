@@ -22,7 +22,7 @@ import zlib
 sys.path.insert(0, os.path.dirname(__file__))
 from common import http, jget, log, Publisher, fnirs_match, ext_of, strip_html, read_jsonl, STATS, WORK, R5  # noqa: E402
 
-R = '<PATH_TO_DATA>/ceph/groups/sdp190/dataset-maintainer/fnirs-discovery-20261103'
+R = '<PATH_TO_DATA>/shared_storage/groups/research_group/dataset-maintainer/fnirs-discovery-20261103'
 GROUPS = ['zenodo', 'figshare', 'osf', 'dryad', 'dataverse', 'mendeley', 'openneuro', 'dandi', 'hf', 'physionet',
           'sciencedb', 'github', 'doi', 'other']
 
@@ -508,14 +508,14 @@ def L_sciencedb(c):
 
 
 def L_nemar(land):
-    """NEMAR dataset files from the nemarDatasets GitHub tree at the DOI's version tag (?v=v1.0.2), not HEAD: data.nemar.org
+    """NEMAR dataset files from the dataset_repo GitHub tree at the DOI's version tag (?v=v1.0.2), not HEAD: data.nemar.org
     serves /<id>/<version>/<path>, and HEAD sizes belong to later versions (size-mismatch loop, debug 2026-11-04 N1)."""
     nm = re.search(r'(nm\d{6}|on\d{6})', land)
     if not nm:
         return None
     v = re.search(r'[?&]v=(v\d+(?:\.\d+)*)', land)
     ref = v.group(1) if v else 'HEAD'
-    st, j, d = jget(f'https://api.github.com/repos/nemarDatasets/{nm.group(1)}/git/trees/{ref}?recursive=1', interval=65.0)
+    st, j, d = jget(f'https://api.example.org/repos/datasets/{nm.group(1)}/git/trees/{ref}?recursive=1', interval=65.0)
     if st == 200 and isinstance(j, dict):
         return {'status': 200, 'nemar_id': nm.group(1), 'nemar_ref': ref, 'access': 'open',
                 'files': [{'name': x['path'], 'size': x.get('size')} for x in j.get('tree') or [] if x.get('type') == 'blob']}

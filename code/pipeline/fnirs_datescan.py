@@ -8,7 +8,7 @@ Allowlist (exact literal only, no pattern widening): the campaign directory name
 nm000516/nm000470 provenance lines; not a recording or personal date) is blanked before matching (privacy-reviewd restart, 24 Oct)."""
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, "<PATH_TO_DATA>/ceph/groups/sdp190/dataset-maintainer/NEMAR-repository-20261005/harness")
+sys.path.insert(0, "<PATH_TO_DATA>/shared_storage/groups/research_group/dataset-maintainer/NEMAR-repository-20261005/harness")
 from privacy-reviewb_datescrub import PATS
 
 T = sys.argv[1].rstrip("/")
@@ -53,7 +53,7 @@ for p in walk():
     ntext += 1
     t = open(p, "rb").read().decode("utf-8", "replace")
     t = t.replace("NEMAR-repository-20261005", "NEMAR-repository-CAMPAIGN")
-    # fNIRS lane (05 Nov): numeric TSV cells (onsets/durations like 58.20800931) are not dates; DOIs carry posting dates
+    # fNIRS conversion batch (05 Nov): numeric TSV cells (onsets/durations like 58.20800931) are not dates; DOIs carry posting dates
     if p.endswith(".tsv"):
         t = "\n".join("\t".join("" if re.fullmatch(r"[-+]?\d+(\.\d+)?([eE][-+]?\d+)?", c.strip()) else c for c in l.split("\t")) for l in t.splitlines())
     t = re.sub(r"\b10\.\d{4,9}/[^\s\"'<>]+", " ", t)

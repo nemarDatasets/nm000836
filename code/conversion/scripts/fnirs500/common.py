@@ -23,7 +23,7 @@ import urllib.request
 UA = 'eegdash-census-tools/0.1 (contact:b.contributor@example.invalid.com)'
 WORK = os.environ.get('WORK_LOCAL', '/work')
 CACHE = os.path.join(WORK, 'cache')
-R5 = os.environ.get('R5', '<PATH_TO_DATA>/shared_storage/groups/research_group/dataset-maintainer/census-tools-20261103')
+R5 = os.environ.get('R5', '<PATH_TO_DATA>')
 JOB = os.environ.get('JOB_NAME', 'local')
 os.makedirs(CACHE, exist_ok=True)
 

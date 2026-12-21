@@ -3,8 +3,8 @@
 # Tree: <PATH_TO_DATA>/workspace/<id>/bids ; reports: <PATH_TO_DATA>/workspace/<id>/conv/{conversion_report,gate_report}.json ; status: <PATH_TO_DATA>/workspace/<id>/STATE
 # An existing non-empty tree is moved aside (bids.prev-<ts>), never deleted. One converter at a time per dataset (LOCK dir).
 set -uo pipefail
-R6=<PATH_TO_DATA>/shared_storage/groups/research_group/dataset-maintainer/BIDS-NIRS-converter-20261104
-ROOT=<PATH_TO_DATA>/shared_storage/groups/research_group/dataset-maintainer/NEMAR-repository-20261005
+R6=<PATH_TO_DATA>
+ROOT=<PATH_TO_DATA>
 ID=$1; SNAP=$2; LIM=${3:-0}
 W=$<PATH_TO_DATA>/workspace/$ID; T=$W/bids; C=$W/conv
 mkdir -p $W

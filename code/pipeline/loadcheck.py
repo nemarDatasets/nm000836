@@ -178,7 +178,7 @@ def check_dataset(pid, root, max_files, direct=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--out', required=True)
-    ap.add_argument('--root', default='<PATH_TO_DATA>/ceph/groups/sdp190/dataset-maintainer/BIDS-NIRS-converter-20261104/work')
+    ap.add_argument('--root', default='<PATH_TO_DATA>')
     ap.add_argument('--jobs', type=int, default=8)
     ap.add_argument('--max-files', type=int, default=0)
     ap.add_argument('--roots', help='TSV id<TAB>bids path: check these trees (read-only) instead of <PATH_TO_DATA>/workspace/<id>/bids')

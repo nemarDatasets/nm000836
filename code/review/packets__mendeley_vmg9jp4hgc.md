@@ -1,9 +1,9 @@
 # Review packet: mendeley_vmg9jp4hgc
 
 - cid: mendeley:vmg9jp4hgc | family: table | census format: generic:mat | device: unknown | licence: CC-BY-4.0 | census hours 7.94 | census participants 40
-- BIDS tree: <PATH_TO_DATA>/ceph/groups/sdp190/dataset-maintainer/BIDS-NIRS-converter-20261104<PATH_TO_DATA>/workspace/mendeley_vmg9jp4hgc/bids
-- converter snapshot: <PATH_TO_DATA>/ceph/groups/sdp190/dataset-maintainer/BIDS-NIRS-converter-20261104/code/ca02b73ce3/scripts/fnirs_bids (commit ca02b73ce3)
-- dataset config: <PATH_TO_DATA>/ceph/groups/sdp190/dataset-maintainer/BIDS-NIRS-converter-20261104/code/ca02b73ce3/scripts/fnirs_bids/configs/mendeley_vmg9jp4hgc.json
+- BIDS tree: <PATH_TO_DATA>
+- converter snapshot: <PATH_TO_DATA> (commit ca02b73ce3)
+- dataset config: <PATH_TO_DATA>
 
 ## Gate report
 ```json

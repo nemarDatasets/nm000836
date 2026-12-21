@@ -1,7 +1,7 @@
 {
  "id": "mendeley_vmg9jp4hgc",
  "qc_version": "qc-1",
- "tree": "<PATH_TO_DATA>/ceph/groups/sdp190/dataset-maintainer/BIDS-NIRS-converter-20261104/facts/try/mendeley_vmg9jp4hgc/bids",
+ "tree": "<PATH_TO_DATA>",
  "n_recordings": 160,
  "n_read": 160,
  "read_errors": [],

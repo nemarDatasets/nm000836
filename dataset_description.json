@@ -16,7 +16,7 @@
       "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The repository record (doi:10.17632/vmg9jp4hgc) says: \"There are two types of uploaded data as follows: first the relative changes in concentration of oxygenated hemoglobin, deoxygenated hemoglobin, and total hemoglobin; second, 3d coordinates of anatomical landmark and the placement of optodes.\" Source format as read by the converter: NIRS-KIT-style MATLAB structs."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "BIDS-NIRS converter",
       "Version": "a592a70c51",
       "CodeURL": "https://github.com/nemarDatasets/nm000836/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"

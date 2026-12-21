@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study",
-  "description": "A derivative BIDS-NIRS dataset of functional near-infrared spectroscopy recordings from 40 participants, collected to assess the test-retest reliability of brain activation evoked by robotic passive hand movement synchronized with a video game. The study used a randomized crossover design. The data hold unfiltered oxygenated and deoxygenated haemoglobin concentration changes (24 HbO and 24 HbR channels per recording) converted to SNIRF from a Mendeley Data release.",
-  "methods_description": "Relative concentration changes of oxygenated and deoxygenated haemoglobin were recorded with fNIRS in a randomized crossover design, with up to four runs per subject. The released values were converted unchanged to SNIRF in BIDS-NIRS format, without filtering, resampling, cropping or rescaling.",
+  "description": "A derivative BIDS-NIRS dataset of functional near-infrared spectroscopy recordings from 40 participants in a randomized crossover test-retest study. Brain activation was induced by robotic passive hand movement synchronized with a video game. The release contains unmodified oxygenated (HbO) and deoxygenated (HbR) hemoglobin concentration changes, converted to SNIRF from the original Mendeley Data deposit.",
+  "methods_description": "Relative concentration changes of HbO and HbR were recorded with fNIRS (24 HbO and 24 HbR channels per recording, typically four runs per subject). The released values were converted unchanged to SNIRF in BIDS-NIRS format, without filtering, resampling, cropping, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,7 +36,7 @@
       "term": "hemoglobin"
     },
     {
-      "term": "randomized crossover trial"
+      "term": "randomized crossover"
     }
   ],
   "related_identifiers": [
@@ -75,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "75a8fd7a3a5bd6c546fb0f3e0487890f1bd86a641feb8b00bc93a0b9d950a71d"
+  "source_hash": "2836e7093320448ee7a2f8840c1e1151b01f44b0c962f4d278ea39eb80d8aca2"
 }

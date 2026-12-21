@@ -4,7 +4,7 @@
 
 - Source: mendeley mendeley:vmg9jp4hgc, DOI https://doi.org/10.17632/vmg9jp4hgc, URL https://data.mendeley.com/datasets/vmg9jp4hgc
 - Title (repository metadata): Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study
-- Retrieved: 2026-11-03T23:45:02Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
+- Retrieved: 2026-11 by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
 - Files: 320 of 320 original files (1,214,229,073 of 1,214,229,073 bytes), same relative paths as released. Archives are kept as released (not unpacked).
 - Checksums: mendeley_vmg9jp4hgc/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 320}.

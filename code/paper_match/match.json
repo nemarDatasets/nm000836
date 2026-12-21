@@ -1,13 +1,13 @@
 {
  "nm": "nm000836",
- "written_utc": "2026-11-08T16:54:57Z",
+ "written_utc": "2026-11",
  "matched_against": {
   "repo": "nemarDatasets/nm000836",
   "branch": "main",
   "sha": "c2236e9942c9d518114487ca21d7d7ac6f02e434",
-  "commit_date": "2026-11-05T21:10:12+00:00",
+  "commit_date": "2026-11+00:00",
   "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
-  "cloned_utc": "2026-11-08T15:28:50Z",
+  "cloned_utc": "2026-11",
   "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
  },
  "document": {

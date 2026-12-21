@@ -8,7 +8,7 @@
 # title: Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study
 # source_kind: repository record (DataCite / repository API)
 # source_url: https://api.datacite.org/dois/10.17632%2Fvmg9jp4hgc
-# retrieved: 2026-11-08T15:29:37Z
+# retrieved: 2026-11
 # converter: DataCite JSON / repository API / attached documents
 # sha256: 711bf6dd82586ce4c189e29a40d7c37fdcb88de9cde323ab968c9a41e38e9e93
 # format: one paragraph per line as "<idx>\t<loc>\t<text>" (loc = JATS section path or PDF page)

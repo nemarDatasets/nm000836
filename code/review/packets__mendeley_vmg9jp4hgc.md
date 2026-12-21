@@ -111,10 +111,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (bids-conversion, scripts/fnirs_bids)",
       "Version": "ca02b73ce3",
-      "CodeURL": "https://github.com/brucontributor/ieeg-discovery-agent/tree/BIDS-NIRS-converter/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/brucontributor/bids-conversion/tree/BIDS-NIRS-converter/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR copy"
     }
   ],
   "SourceDatasets": [
@@ -188,11 +188,11 @@ sub-B40	B
 ```
 # Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
 ## Original description (repository metadata, shortened)
 
-Test-retest reliability (TRR) of brain activation, the likelihood that a certain brain area is repeatedly activated, is deeply related to brain plasticity, the basic paradigm of rehabilitation. In this study, we opted for a video game (VG) to promote TRR of robotic passive hand movement (RPHM), [...]
+Test-retest reliability (TRR) of brain activation, the likelihood that a certain brain area is repeatedly activated, is deeply related to brain plasticity, the basic paradigm of rehabilitation. In this study, we opted for a video game (VG) to promote TRR of robotic passive hand movement (RPHM), ...
 
 ## Source
 

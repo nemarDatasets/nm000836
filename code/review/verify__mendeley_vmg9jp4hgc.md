@@ -2,5 +2,5 @@ VERIFY: RESOLVED
 P1-1 RESOLVED config (code/da40747979 configs/mendeley_vmg9jp4hgc.json) subject_regex `([AB]\d{2})\d1\.mat$`, run_regex, group_regex, subjects_expected 40; bids has 40 subjects (sub-A01..A20, sub-B21..B40), 160 snirf; participants.tsv 40 rows with group A/B; gate_report GATE_OK.
 P1-2 RESOLVED config now has `no_candidate_paper: true` and `paper_doi: null`. bids/README has no "Candidate paper", no brb3.1788 / PMC7559614 reference and no 780/805/830 nm wavelength sentence (grep over README, top-level json and sub-A01 sidecars: 0 hits); README line 54 "no associated paper identified" is now consistent. Participants text (lines 30-31) cites 40 from the census only. SNIRF sub-A01 run-1 nirs/probe/wavelengths is now an empty array (no paper-derived values).
 Note (not P0/P1): with an empty probe/wavelengths array, MNE's read_raw_snirf may not load HbO/HbR-only files; coordinator should check the MNE load count. If it fails, write nominal placeholder wavelengths with an explicit sidecar/README note (converter change).
-Gate: STATE last line gated_ok (2026-11-05T04:33:51Z); gate_report GATE_OK, reasons []; snapshot da40747979.
+Gate: STATE last line gated_ok (2026-11); gate_report GATE_OK, reasons []; snapshot da40747979.
 Subject labels: A01..B40, short letter+digit source codes, not name-like. No new P0.

@@ -30,7 +30,7 @@ for r in csv.DictReader(open(sys.argv[1]),delimiter='\t'):
             import json as _j
             t=_j.load(open(f"<PATH_TO_DATA>/ceph/groups/sdp190/dataset-maintainer/BIDS-NIRS-converter-20261104<PATH_TO_DATA>/workspace/{sys.argv[2]}/bids/dataset_description.json"))['Name'].replace(' (fNIRS)','')
         except Exception: pass
-        print((f"https://doi.org/{doi} " if doi else (row['url']+' '))+f"({row['repository']} {idp}, {t[:120]}; licence {row['licence']}: private copy, not for redistribution)")
+        print((f"https://doi.org/{doi} " if doi else (row['url']+' '))+f"({row['repository']} {idp}, {t[:120]}; licence {row['licence']}: curated copy, not for redistribution)")
         print(idp); print(doi or idp); print(t[:60])
 PYP
 )
@@ -57,7 +57,7 @@ say "START $ID (fnirs_deposit) up=$UP"
 export GIT_CONFIG_COUNT=2 GIT_CONFIG_KEY_0=gc.auto GIT_CONFIG_VALUE_0=0 GIT_CONFIG_KEY_1=maintenance.auto GIT_CONFIG_VALUE_1=false
 # ---- markers / existing id
 [ -e $ROOT/PUBLICATION_HOLD ] || hold "PUBLICATION_HOLD missing"
-[ -e $W/NEVER_PUBLISH ] || echo "BIDS-NIRS-converter-1104 $(date -u +%FT%TZ): private NEMAR deposit (dataset-curator 4 Nov 2026 fNIRS lane), never publish" > $W/NEVER_PUBLISH
+[ -e $W/NEVER_PUBLISH ] || echo "BIDS-NIRS-converter-1104 $(date -u +%FT%TZ): NEMAR deposit (dataset-curator 4 Nov 2026 fNIRS lane), never publish" > $W/NEVER_PUBLISH
 [ -d $W/PUBLISH_ONCE.d ] || mkdir $W/PUBLISH_ONCE.d
 [ -z "$(ls -A $W/PUBLISH_ONCE.d)" ] || hold "PUBLISH_ONCE.d not empty"
 [ -e $W/PUBLISH_DISABLED ] || echo "BIDS-NIRS-converter-1104 $(date -u +%FT%TZ): private deposit, never publish" > $W/PUBLISH_DISABLED
@@ -234,7 +234,7 @@ if [ "$HEAD" = "$RMAIN" ]; then MAINOK=1; else
 fi
 anx "git annex find --include='*' --format='\${key}\t\${bytesize}\t\${file}\n'" > $D/annexed.tsv
 NA=$(grep -c . $D/annexed.tsv)
-python3 $H/b3w8_pennepi_s3check.py $NM $D/s3_objects.tsv <PATH_TO_DATA>/workspace/s3env > $D/s3check.log 2>&1; rm -f <PATH_TO_DATA>/workspace/s3env
+python3 $H/s3_check.py $NM $D/s3_objects.tsv <PATH_TO_DATA>/workspace/s3env > $D/s3check.log 2>&1; rm -f <PATH_TO_DATA>/workspace/s3env
 S3R=$(python3 - $D <<'PYX'
 import os,sys
 D=sys.argv[1]; s3={}
@@ -267,7 +267,7 @@ say "DEP_DONE $NM $HEAD"
 EV=$release/events; mkdir -p $EV
 [ -e $EV/$SHORT.VERIFY_OK ] || { echo "$ID $NM $HEAD VERIFY_OK $(date -u +%FT%TZ)" > $EV/$SHORT.VERIFY_OK.tmp && mv $EV/$SHORT.VERIFY_OK.tmp $EV/$SHORT.VERIFY_OK; }
 
-# enrich lane (dataset-curator 5 Nov 2026 10:52 UTC): every NEW deposit also gets sourcedata/ (original release), code/ (conversion
+# enrichment pass (dataset-curator 5 Nov 2026 10:52 UTC): every NEW deposit also gets sourcedata/ (original release), code/ (conversion
 # code, review, gate), sourcedata/paper/ (OA PDF when the licence allows it) and code/qc/ (unit + channel checks) as version
 # 1.0.1, with all enrich gates (post_deposit_enrich.sh -> qc, paper, enrich_one.sh). NO_ENRICH=1 skips it.
 if [ "${NO_ENRICH:-0}" != 1 ] && [ -s $release/enrich/CURRENT_SNAP ]; then

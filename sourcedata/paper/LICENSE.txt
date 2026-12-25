@@ -1,9 +1,0 @@
-Paper: There is No test–retest reliability of brain activation induced by robotic passive hand movement: A functional NIRS study
-DOI: https://doi.org/10.1002/brb3.1788
-Journal / year: Brain and Behavior 2020
-File: 10.1002_brb3.1788.pdf (sha256 8b02583e21a35ab5adc9dd123a74ae6caaac995801d1145cb1092f6597744517, 1521941 bytes)
-Downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC7559614.1/PMC7559614.1.pdf (final URL https://pmc-oa-opendata.s3.amazonaws.com/PMC7559614.1/PMC7559614.1.pdf)
-Version: publishedVersion (PMC)
-Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC7559614.1/PMC7559614.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true); retrieved 2026-11.
-The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

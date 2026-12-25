@@ -1,5 +1,7 @@
 # Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 This derivative BIDS-NIRS dataset contains the released oxygenated and deoxygenated haemoglobin concentration changes converted to SNIRF. Values were not filtered, resampled, cropped, or rescaled. The source release is identified in `sourcedata/LICENCE-source.txt` and is licensed CC-BY-4.0.
 
 ## Census

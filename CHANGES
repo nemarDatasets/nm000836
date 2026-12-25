@@ -1,4 +1,5 @@
 1.0.18	2026-12-20
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Scrubbed workstation paths, personal contact details, worker tags, and internal pipeline names from code, provenance, and paper text while preserving reproducibility with relative paths and neutral placeholders.
   - Corrected dataset version metadata and EthicsApprovals punctuation; documented the complete recording census, channel counts, sampling-rate exception, subject map, and directory layout.
   - Regenerated the official NEMAR CC-BY-4.0 LICENSE and verified the repository with the Gate v3.0 mimic and exact CI evidence checks.

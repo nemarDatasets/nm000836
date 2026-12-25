@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study",
-  "description": "A derivative BIDS-NIRS dataset of functional near-infrared spectroscopy recordings from 40 participants in a randomized crossover test-retest study. Brain activation was induced by robotic passive hand movement synchronized with a video game. The release contains unmodified oxygenated (HbO) and deoxygenated (HbR) hemoglobin concentration changes, converted to SNIRF from the original Mendeley Data deposit.",
-  "methods_description": "Relative concentration changes of HbO and HbR were recorded with fNIRS (24 HbO and 24 HbR channels per recording, typically four runs per subject). The released values were converted unchanged to SNIRF in BIDS-NIRS format, without filtering, resampling, cropping, or rescaling.",
+  "description": "A derivative BIDS-NIRS dataset of functional near-infrared spectroscopy recordings from 40 participants, used to assess test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a video game. The study used a randomized crossover design. It contains released oxygenated and deoxygenated haemoglobin concentration changes (48 channels per recording, 160 recordings) converted unchanged to SNIRF.",
+  "methods_description": "Relative concentration changes of oxygenated and deoxygenated haemoglobin were recorded with fNIRS (24 HbO and 24 HbR channels) over four runs per participant in a randomized crossover design. The released values were converted to SNIRF without filtering, resampling, cropping, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -18,10 +18,10 @@
   },
   "keywords": [
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "fNIRS"
     },
     {
-      "term": "fNIRS"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "test-retest reliability"
@@ -36,7 +36,7 @@
       "term": "hemoglobin"
     },
     {
-      "term": "randomized crossover"
+      "term": "crossover study"
     }
   ],
   "related_identifiers": [
@@ -75,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2836e7093320448ee7a2f8840c1e1151b01f44b0c962f4d278ea39eb80d8aca2"
+  "source_hash": "7419a40412e1518f8355203ee0996e17661c9827f732a8930fa32baac81a4e9f"
 }

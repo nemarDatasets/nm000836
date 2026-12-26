@@ -20,7 +20,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = 'eegdash-census-tools/0.1 (contact:b.contributor@example.invalid.com)'
+UA = 'eegdash-census-tools/0.1 (contact:REDACTED)'
 WORK = os.environ.get('WORK_LOCAL', '/work')
 CACHE = os.path.join(WORK, 'cache')
 R5 = os.environ.get('R5', '<PATH_TO_DATA>')

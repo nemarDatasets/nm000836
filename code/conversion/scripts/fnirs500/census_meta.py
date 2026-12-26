@@ -15,7 +15,7 @@ import time
 import urllib.parse
 import urllib.request
 
-UA = {'User-Agent': 'fnirs-census/1.0 (contact:dataset-curator.contributor@example.invalid.com)'}
+UA = {'User-Agent': 'fnirs-census/1.0 (contact:REDACTED)'}
 
 
 def http_json(url, timeout=30, headers=None):

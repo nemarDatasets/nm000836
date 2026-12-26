@@ -56,3 +56,9 @@ Please cite Bae, Sungjin; Park, Jincheol; Lim, Yong Seob; Chang, Pyung-Hun, the 
 ## Conversion notes
 
 The source files contain HbO, HbR, and HbT-related values. This conversion retains the released HbO and HbR values as 48 processed channels per recording. The release also has 160 companion MATLAB files with 3D coordinates; these were not converted, so optode positions are missing here.
+
+## Ethics
+
+The related open-access publication (Bae, Lee, and Chang, 2020, *Brain and Behavior*, DOI `10.1002/brb3.1788`, `PMC7559614`) states:
+
+> "Before the experiment, all subjects were fully informed about the purpose of the research and provided written, informed consent. This study was approved by the Institutional Review Board of Daegu Gyeongbuk Institute of Science and Technology."

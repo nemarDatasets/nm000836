@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset from a randomized crossover study assessing the test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a video game. Forty participants in two groups completed four runs across two periods, with robotic passive hand movement delivered either with or without the video game. The BIDS-NIRS derivative holds oxygenated and deoxygenated haemoglobin concentration changes converted to SNIRF, with 48 channels per recording.",
-  "methods_description": "Crossover design with two groups (A and B). Each group received robotic passive hand movement with the video game in one period and robotic passive hand movement alone in the other, with two runs per period. fNIRS recorded HbO and HbR concentration changes in 24 channels each. The released values were converted to SNIRF without filtering, resampling, cropping, or rescaling.",
+  "description": "A derivative BIDS-NIRS dataset of functional near-infrared spectroscopy recordings from 40 participants in a randomized crossover study of robotic passive hand movement, performed with or without a synchronized video game. It contains oxygenated and deoxygenated haemoglobin concentration changes (48 channels per recording, 160 SNIRF files) converted unchanged from the original Mendeley Data release. The data support assessment of test-retest reliability of movement-induced brain activation.",
+  "methods_description": "Participants were assigned to two groups in a crossover design with four runs. Group A received robotic passive hand movement with the video game in runs 1-2 and movement alone in runs 3-4; Group B received the reverse order. Released HbO and HbR concentration changes were converted to SNIRF without filtering, resampling, cropping, or rescaling. Sampling rate was 37.037 Hz for 159 recordings; sub-A06 run 2 was recorded at 7.4074 Hz. Subject sub-A05 has runs 1, 2, 3 and 5 (source file A0551.mat); the run number 5 may be a file-name error in the source and was kept as released. Optode coordinate files in the source were not converted.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,15 +33,16 @@
       "term": "video game"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "hemoglobin"
     },
     {
       "term": "crossover study"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
+      "term": "motor cortex activation"
     }
   ],
   "related_identifiers": [
@@ -59,6 +60,11 @@
       "identifier": "https://nemar.org/dataset/nm000836",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1002/brb3.1788",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -80,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3b496b911342a56148161f63384994bc585a8d9378fe9330b464b705bf8e8de5"
+  "source_hash": "3d4d0940f5fb0af360054c778e46712afef4601fc715fdf79aaaeeeec246d1c0"
 }

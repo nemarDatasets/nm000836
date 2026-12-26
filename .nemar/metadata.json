@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study",
-  "description": "A derivative BIDS-NIRS dataset of functional near-infrared spectroscopy recordings from 40 participants, used to assess test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a video game. The study used a randomized crossover design. It contains released oxygenated and deoxygenated haemoglobin concentration changes (48 channels per recording, 160 recordings) converted unchanged to SNIRF.",
-  "methods_description": "Relative concentration changes of oxygenated and deoxygenated haemoglobin were recorded with fNIRS (24 HbO and 24 HbR channels) over four runs per participant in a randomized crossover design. The released values were converted to SNIRF without filtering, resampling, cropping, or rescaling.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset from a randomized crossover study assessing the test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a video game. Forty participants in two groups completed four runs across two periods, with robotic passive hand movement delivered either with or without the video game. The BIDS-NIRS derivative holds oxygenated and deoxygenated haemoglobin concentration changes converted to SNIRF, with 48 channels per recording.",
+  "methods_description": "Crossover design with two groups (A and B). Each group received robotic passive hand movement with the video game in one period and robotic passive hand movement alone in the other, with two runs per period. fNIRS recorded HbO and HbR concentration changes in 24 channels each. The released values were converted to SNIRF without filtering, resampling, cropping, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -14,14 +14,14 @@
           "name": "Department of Robotics Engineering Graduate School Daegu Gyeongbuk Institute of Science &amp; Technology Daegu Korea"
         }
       ]
-    }
+    },
+    "Park, Jincheol": {},
+    "Lim, Yong Seob": {},
+    "Chang, Pyung-Hun": {}
   },
   "keywords": [
     {
       "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
     },
     {
       "term": "test-retest reliability"
@@ -33,10 +33,15 @@
       "term": "video game"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemoglobin concentration"
     },
     {
       "term": "crossover study"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -75,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7419a40412e1518f8355203ee0996e17661c9827f732a8930fa32baac81a4e9f"
+  "source_hash": "3b496b911342a56148161f63384994bc585a8d9378fe9330b464b705bf8e8de5"
 }

@@ -4,7 +4,10 @@
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Bae, Sungjin"
+    "Bae, Sungjin",
+    "Park, Jincheol",
+    "Lim, Yong Seob",
+    "Chang, Pyung-Hun"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17632/vmg9jp4hgc",
@@ -29,10 +32,7 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite Bae, Sungjin. \"Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study\". https://data.mendeley.com/datasets/vmg9jp4hgc, and this NEMAR deposit.",
-  "DatasetVersion": "1.0.18",
-  "Version": "1.0.18",
-  "EthicsApprovals": [
-    "This study was approved by the Institutional Review Board of Daegu Gyeongbuk Institute of Science and Technology."
-  ]
+  "HowToAcknowledge": "Please cite Bae, Sungjin; Park, Jincheol; Lim, Yong Seob; Chang, Pyung-Hun. \"Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study\". https://data.mendeley.com/datasets/vmg9jp4hgc, and this NEMAR deposit.",
+  "DatasetVersion": "1.0.19",
+  "Version": "1.0.19"
 }

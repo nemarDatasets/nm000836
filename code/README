@@ -2,7 +2,7 @@
 
 - conversion/scripts/: the fnirs_bids converter exactly as it was at commit a592a70c51 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/mendeley_vmg9jp4hgc.json when one was used).
 - conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/mendeley_vmg9jp4hgc/ into a new directory (python + requirements.txt).
+- conversion/run.sh: re-runs the conversion from sourcedata/mendeley_vmg9jp4hgc/ into a new directory (python + requirements.txt). The original files are not in this repository; download them from https://data.mendeley.com/datasets/vmg9jp4hgc into that path first.
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
 - qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.

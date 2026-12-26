@@ -1,3 +1,10 @@
+1.0.19	2026-12-26
+  - Removed the EthicsApprovals entry and the README Ethics section: the quoted sentence comes from a different study (doi:10.1002/brb3.1788), not from this dataset's record.
+  - Authors and citation now list all four contributors of the Mendeley Data record.
+  - README: added the source section and the run-to-condition key from the source record; removed references to sourcedata/; corrected the statement on optode positions.
+  - code/README: states where to download the original files.
+  - No recording changed.
+
 1.0.18	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Scrubbed workstation paths, personal contact details, worker tags, and internal pipeline names from code, provenance, and paper text while preserving reproducibility with relative paths and neutral placeholders.

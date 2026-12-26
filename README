@@ -1,8 +1,10 @@
 # Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+This derivative BIDS-NIRS dataset contains the released oxygenated and deoxygenated haemoglobin concentration changes converted to SNIRF. Values were not filtered, resampled, cropped, or rescaled. The source release is licensed CC-BY-4.0.
 
-This derivative BIDS-NIRS dataset contains the released oxygenated and deoxygenated haemoglobin concentration changes converted to SNIRF. Values were not filtered, resampled, cropped, or rescaled. The source release is identified in `sourcedata/LICENCE-source.txt` and is licensed CC-BY-4.0.
+## Source
+
+Mendeley Data, version 1: https://data.mendeley.com/datasets/vmg9jp4hgc (DOI 10.17632/vmg9jp4hgc). The original MATLAB files are not included here and remain available from that record.
 
 ## Census
 
@@ -13,9 +15,17 @@ This derivative BIDS-NIRS dataset contains the released oxygenated and deoxygena
 - Sampling rates: 159 recordings have `sampling_rates_hz` value `37.037`; the exception is `sub-A06/nirs/sub-A06_task-unknown_run-2_nirs.snirf` with value `7.4074`. These are the values in all 160 recording sidecars.
 - Tasks: `unknown` for every recording. Events: none.
 
-## Participants and source mapping
+## Participants, groups and runs
 
-`participants.tsv` contains all 40 BIDS subjects and their source groups. `sourcedata/numeric_code_map.tsv` contains only benign numeric source codes (`A01`–`A20`, `B21`–`B40`) mapped to the corresponding BIDS label; it contains no names, personal codes, or timestamps.
+`participants.tsv` contains all 40 BIDS subjects and their source group. Subject labels are the group letter and subject number used in the source file names.
+
+The source record describes a crossover design with four sessions. The run number is the session digit of the source file name:
+
+- Group A: runs 1 and 2 are robotic passive hand movement with the video game (Period 1); runs 3 and 4 are robotic passive hand movement alone (Period 2).
+- Group B: runs 1 and 2 are robotic passive hand movement alone (Period 1); runs 3 and 4 are robotic passive hand movement with the video game (Period 2).
+- `sub-A05` run 5 comes from the source file `A0551.mat`. The record does not define a session 5, and the companion coordinate file for that subject is numbered session 4, so this may be a file-name error in the source. The number was kept as released.
+
+The task label in the file names is `unknown`; use the list above for the condition.
 
 ## Directory layout
 
@@ -32,14 +42,6 @@ code/
   README, conversion/, pipeline/, processing/, qc/, review/, facts.json, summary.json
 derivatives/neuralreport/
   README.md, dataset_description.json, report.html, summary.json
-sourcedata/
-  LICENCE-source.txt
-  README
-  numeric_code_map.tsv
-  mendeley_vmg9jp4hgc/EXCLUDED.tsv
-  mendeley_vmg9jp4hgc/MANIFEST.tsv
-  paper/10.17632_vmg9jp4hgc.txt
-  paper/LICENSE.txt
 sub-*/nirs/
   *_coordsystem.json, *_optodes.tsv
   *_channels.tsv, *_nirs.json, *_nirs.snirf
@@ -49,12 +51,8 @@ Each `sub-*/nirs/` directory contains the subject's coordinate and optode files 
 
 ## Citation and licence
 
-Please cite Bae, Sungjin, the original data release at https://doi.org/10.17632/vmg9jp4hgc, and this NEMAR deposit. The source and this repository are distributed under CC-BY-4.0; see `LICENSE` and `sourcedata/LICENCE-source.txt`.
-
-## Ethics
-
-The release metadata states: “This study was approved by the Institutional Review Board of Daegu Gyeongbuk Institute of Science and Technology.”
+Please cite Bae, Sungjin; Park, Jincheol; Lim, Yong Seob; Chang, Pyung-Hun, the original data release at https://doi.org/10.17632/vmg9jp4hgc, and this NEMAR deposit. The source and this repository are distributed under CC-BY-4.0; see `LICENSE`.
 
 ## Conversion notes
 
-The source files contain HbO, HbR, and HbT-related values. This conversion retains the released HbO and HbR values as 48 processed channels per recording. The source did not provide optode positions usable as anatomical coordinates; the BIDS optode files document that limitation. The numeric subject map is retained for provenance and contains no identifying information.
+The source files contain HbO, HbR, and HbT-related values. This conversion retains the released HbO and HbR values as 48 processed channels per recording. The release also has 160 companion MATLAB files with 3D coordinates; these were not converted, so optode positions are missing here.

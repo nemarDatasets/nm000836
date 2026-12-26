@@ -1,4 +1,4 @@
-1.0.2	2026-12-26
+1.0.19	2026-12-26
 	- Added Institutional Review Board ethics approval statement from related paper (DOI 10.1002/brb3.1788, PMC7559614).
 	- Restored git-annex symlink modes for SNIRF recordings.
 	- Removed unused pipeline debris and redacted placeholder contact emails in curation scripts.

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Test-retest reliability of brain activation induced by robotic passive hand movement synchronized with a Video game: A randomized crossover functional NIRS study",
-  "description": "A derivative BIDS-NIRS dataset of functional near-infrared spectroscopy recordings from 40 participants in a randomized crossover study of robotic passive hand movement, performed with or without a synchronized video game. It contains oxygenated and deoxygenated haemoglobin concentration changes (48 channels per recording, 160 SNIRF files) converted unchanged from the original Mendeley Data release. The data support assessment of test-retest reliability of movement-induced brain activation.",
-  "methods_description": "Participants were assigned to two groups in a crossover design with four runs. Group A received robotic passive hand movement with the video game in runs 1-2 and movement alone in runs 3-4; Group B received the reverse order. Released HbO and HbR concentration changes were converted to SNIRF without filtering, resampling, cropping, or rescaling. Sampling rate was 37.037 Hz for 159 recordings; sub-A06 run 2 was recorded at 7.4074 Hz. Subject sub-A05 has runs 1, 2, 3 and 5 (source file A0551.mat); the run number 5 may be a file-name error in the source and was kept as released. Optode coordinate files in the source were not converted.",
+  "description": "A derivative BIDS-NIRS conversion of a randomized crossover functional near-infrared spectroscopy study of test-retest reliability. Forty participants received robotic passive hand movement, either synchronized with a video game or alone, across four runs. The dataset provides oxygenated and deoxygenated haemoglobin concentration changes converted to SNIRF from the original Mendeley Data release.",
+  "methods_description": "Participants were assigned to two groups in a crossover design. Group A received robotic passive hand movement with a video game in Period 1 and movement alone in Period 2, and Group B received the reverse order. HbO and HbR concentration changes (24 channels each) were recorded with fNIRS and converted unchanged to SNIRF. The original 3D coordinate files were not converted.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,6 +21,9 @@
   },
   "keywords": [
     {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
       "term": "fNIRS"
     },
     {
@@ -33,16 +36,10 @@
       "term": "video game"
     },
     {
+      "term": "crossover trial"
+    },
+    {
       "term": "hemoglobin"
-    },
-    {
-      "term": "crossover study"
-    },
-    {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
-      "term": "motor cortex activation"
     }
   ],
   "related_identifiers": [
@@ -73,7 +70,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.95 GB (798 files)"
+    "288 MB (161 files)"
   ],
   "formats": [
     ".html",
@@ -86,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3d4d0940f5fb0af360054c778e46712afef4601fc715fdf79aaaeeeec246d1c0"
+  "source_hash": "394245650dfb248a377a1218e79d63b7832bce71d1633e68203f05e820cd4248"
 }
